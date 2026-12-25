@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Moh'd Jamshi (Mohamed Jamsheer). Phone-based video editor and filmmaker in Abu Dhabi: wedding films, events, travel and brand reels.">
+<link rel="icon" href="data:,">
+<title>Moh'd Jamshi — Mohamed Jamsheer | Video Editor & Filmmaker, Abu Dhabi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#12060f; --bg2:#1b0a18; --panel:#22101f; --panel2:#2a1426;
+  --ink:#fdf4f8; --muted:#d8b9cb; --faint:#a97e96;
+  --plum:#7b1e5a; --magenta:#e93d8f; --pink:#ff7ab8; --gold:#f2c48d;
+  --line:rgba(255,122,184,.22);
+  --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:
+    radial-gradient(900px 520px at 85% -80px, rgba(233,61,143,.28), transparent 60%),
+    radial-gradient(700px 500px at -10% 30%, rgba(123,30,90,.35), transparent 60%),
+    linear-gradient(180deg,var(--bg),var(--bg2) 55%,#0d040c);
+  color:var(--ink);
+  font-family:"Outfit",system-ui,sans-serif;
+  line-height:1.55;
+  padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  overflow-x:hidden;
+}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+::selection{background:var(--magenta);color:#fff}
+
+/* ---------- nav ---------- */
+nav{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:rgba(18,6,15,.78);border-bottom:1px solid var(--line);
+}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:40px}
+.brand-mark{
+  width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;padding:2px;
+  background:linear-gradient(140deg,var(--magenta),var(--plum));
+  font-family:"Bebas Neue",sans-serif;font-size:17px;letter-spacing:.02em;color:#fff;
+  box-shadow:0 8px 22px rgba(233,61,143,.4);
+}
+.brand-text b{display:block;font-size:16px;letter-spacing:.02em;line-height:1.1}
+.brand-text span{display:block;font-size:11.5px;color:var(--faint);letter-spacing:.16em;text-transform:uppercase}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{
+  text-decoration:none;font-size:14.5px;color:var(--muted);padding:10px 13px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;
+}
+.nav-links a:hover{color:#fff;background:rgba(255,122,184,.12)}
+.nav-cta{background:linear-gradient(135deg,var(--magenta),#b81f6f)!important;color:#fff!important;font-weight:600}
+@media(max-width:640px){.nav-links a:not(.nav-cta){display:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 34px;position:relative}
+.avail{
+  display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;letter-spacing:.04em;
+  border:1px solid var(--line);background:rgba(255,122,184,.08);padding:8px 15px;border-radius:999px;color:var(--pink);
+}
+.avail i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(74,222,128,.25)}50%{box-shadow:0 0 0 7px rgba(74,222,128,.05)}}
+h1{
+  font-family:"Bebas Neue",sans-serif;font-weight:400;
+  font-size:clamp(58px,11.5vw,128px);line-height:.94;letter-spacing:.012em;
+  margin:22px 0 6px;text-transform:uppercase;
+}
+h1 .script{
+  font-family:"Cormorant Garamond",serif;font-style:italic;text-transform:none;
+  background:linear-gradient(95deg,var(--pink),var(--magenta) 55%,var(--gold));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  letter-spacing:0;padding-right:.08em;
+}
+.role{font-size:clamp(18px,3.4vw,24px);color:var(--muted);max-width:640px;font-weight:300}
+.role strong{color:#fff;font-weight:600}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:600;font-size:15.5px;
+  padding:14px 24px;border-radius:999px;min-height:50px;border:1px solid transparent;cursor:pointer;
+  font-family:inherit;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-wa{background:linear-gradient(135deg,#25d366,#128c4b);color:#fff;box-shadow:0 12px 30px rgba(37,211,102,.28)}
+.btn-primary{background:linear-gradient(135deg,var(--magenta),#b81f6f);color:#fff;box-shadow:0 12px 30px rgba(233,61,143,.35)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{background:rgba(255,122,184,.1)}
+.btn svg{width:19px;height:19px;flex:none}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.stat{border:1px solid var(--line);border-radius:var(--radius);padding:18px;background:linear-gradient(160deg,rgba(255,122,184,.07),rgba(255,255,255,.015))}
+.stat b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:34px;letter-spacing:.03em;display:block;line-height:1;color:#fff}
+.stat b em{font-style:normal;color:var(--pink)}
+.stat span{font-size:12.5px;color:var(--faint);letter-spacing:.05em}
+@media(max-width:680px){.stats{grid-template-columns:1fr 1fr}}
+
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line);margin:44px 0 0;padding:13px 0;overflow:hidden;white-space:nowrap;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+          mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:inline-block;animation:scroll 26s linear infinite}
+.marquee span{font-family:"Bebas Neue",sans-serif;font-size:20px;letter-spacing:.14em;color:var(--muted);margin:0 18px}
+.marquee span::after{content:"✦";color:var(--magenta);margin-left:36px;font-size:14px;vertical-align:2px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:64px 0 8px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:8px}
+h2{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(38px,6.5vw,56px);letter-spacing:.02em;line-height:1;text-transform:uppercase}
+h2 .script{font-family:"Cormorant Garamond",serif;font-style:italic;text-transform:none;color:var(--pink);padding-right:.06em}
+.sec-sub{color:var(--muted);max-width:560px;font-weight:300;margin-top:8px}
+
+/* ---------- filters ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin:26px 0 22px}
+.filter{
+  font-family:inherit;font-size:14px;font-weight:500;cursor:pointer;min-height:42px;
+  padding:10px 18px;border-radius:999px;border:1px solid var(--line);
+  background:transparent;color:var(--muted);transition:all .18s ease;
+}
+.filter:hover{color:#fff;border-color:var(--pink)}
+.filter[aria-pressed="true"]{background:linear-gradient(135deg,var(--magenta),#b81f6f);color:#fff;border-color:transparent;box-shadow:0 8px 22px rgba(233,61,143,.35)}
+
+/* ---------- work cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.card{
+  position:relative;display:block;text-decoration:none;border-radius:var(--radius);overflow:hidden;
+  aspect-ratio:9/13.5;border:1px solid var(--line);isolation:isolate;
+  transition:transform .25s ease,box-shadow .25s ease,opacity .3s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(0,0,0,.5),0 0 0 1px rgba(255,122,184,.35)}
+.card.hide{display:none}
+.art{position:absolute;inset:0;z-index:-2}
+.art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,3,9,.05) 40%,rgba(10,3,9,.88) 88%)}
+.art .glyph{
+  position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);
+  font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(44px,7vw,84px);color:rgba(255,255,255,.28);
+  text-shadow:0 10px 40px rgba(0,0,0,.35);line-height:1.05;text-align:center;width:92%;padding:0 4px;
+}
+.art .ring{position:absolute;border:1px solid rgba(255,255,255,.22);border-radius:50%}
+.a1{background:radial-gradient(120% 90% at 20% 0%,#ff9ec7,transparent 55%),linear-gradient(165deg,#8e1e63,#3d0a2e 70%)}
+.a2{background:radial-gradient(120% 90% at 80% 0%,#ffc4a3,transparent 55%),linear-gradient(165deg,#a63d63,#40102c 70%)}
+.a3{background:radial-gradient(120% 90% at 50% 0%,#bfe3ff,transparent 55%),linear-gradient(165deg,#3d5a80,#141c33 72%)}
+.a4{background:radial-gradient(120% 90% at 20% 10%,#ffe29a,transparent 52%),linear-gradient(165deg,#8a5a1e,#2e1a08 72%)}
+.a5{background:radial-gradient(120% 90% at 80% 5%,#c9b8ff,transparent 55%),linear-gradient(165deg,#4a2a7a,#170b30 72%)}
+.a6{background:radial-gradient(120% 90% at 30% 0%,#ffd9ec,transparent 55%),linear-gradient(165deg,#6d3b5e,#24101f 72%)}
+.a7{background:radial-gradient(120% 90% at 70% 0%,#ffb38a,transparent 52%),linear-gradient(165deg,#7a3b2e,#2a100c 72%)}
+.a8{background:radial-gradient(120% 90% at 20% 0%,#ffe9a8,transparent 50%),linear-gradient(165deg,#9c4a1f,#33150a 72%)}
+.a9{background:radial-gradient(120% 90% at 50% 0%,#ffe9a8,transparent 52%),linear-gradient(165deg,#14532d,#0a2418 72%)}
+.a10{background:radial-gradient(90% 70% at 50% 0%,#ffd166,transparent 50%),radial-gradient(120% 90% at 85% 10%,#ff7ab8,transparent 55%),linear-gradient(165deg,#3b0f4f,#12041f 72%)}
+.badge{
+  position:absolute;top:12px;left:12px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  background:rgba(10,3,9,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);
+  padding:6px 11px;border-radius:999px;color:#fff;
+}
+.badge.views{left:auto;right:12px;background:linear-gradient(135deg,var(--magenta),#b81f6f);border-color:transparent}
+.play{
+  position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);
+  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(6px);
+  transition:all .22s ease;
+}
+.card:hover .play{background:var(--magenta);transform:translate(-50%,-50%) scale(1.1);box-shadow:0 14px 34px rgba(233,61,143,.55)}
+.play svg{width:20px;height:20px;margin-left:3px}
+.card-body{position:absolute;left:0;right:0;bottom:0;padding:16px}
+.card-body h3{font-size:17.5px;line-height:1.25;font-weight:600}
+.card-body p{font-size:13px;color:var(--muted);margin-top:3px}
+.watch{margin-top:10px;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--pink)}
+.watch svg{width:15px;height:15px}
+@media(max-width:700px){
+  .card-body{padding:13px}.card-body h3{font-size:15.5px}
+  .art .glyph{font-size:40px}.play{width:48px;height:48px}
+  .badge{font-size:10px;padding:5px 9px}.badge.views{top:46px}
+}
+
+/* ---------- client love ---------- */
+.love-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:26px}
+.love{grid-column:span 2}
+.love.wide{grid-column:span 3}
+@media(max-width:760px){.love,.love.wide{grid-column:span 6}}
+.love{
+  border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;
+  background:linear-gradient(160deg,rgba(233,61,143,.1),rgba(255,255,255,.015));
+}
+.love .tag{display:inline-block;margin-top:12px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--pink);border:1px solid var(--line);padding:5px 10px;border-radius:999px;background:rgba(255,122,184,.07)}
+.love a.watch{text-decoration:none}
+.love .hearts{color:var(--magenta);letter-spacing:4px;font-size:15px}
+.love h3{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:27px;margin:10px 0 6px}
+.love p{color:var(--muted);font-size:14.5px;font-weight:300}
+
+/* ---------- services ---------- */
+.services{margin-top:26px;border-top:1px solid var(--line)}
+.service{
+  display:grid;grid-template-columns:64px 1fr 1.2fr;gap:18px;align-items:baseline;
+  padding:24px 4px;border-bottom:1px solid var(--line);
+}
+.service .no{font-family:"Bebas Neue",sans-serif;font-size:22px;color:var(--magenta);letter-spacing:.08em}
+.service h3{font-size:20px;font-weight:600}
+.service p{color:var(--muted);font-weight:300;font-size:15px}
+@media(max-width:680px){.service{grid-template-columns:44px 1fr}.service p{grid-column:2}}
+
+/* ---------- skills ---------- */
+.skill-groups{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media(max-width:760px){.skill-groups{grid-template-columns:1fr}}
+.skill-box{border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;background:rgba(255,255,255,.02)}
+.skill-box h3{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{
+  font-size:14px;font-weight:500;padding:9px 16px;border-radius:999px;min-height:38px;display:inline-flex;align-items:center;
+  border:1px solid var(--line);background:rgba(255,122,184,.06);color:var(--ink);
+}
+.chip.learning{border-style:dashed;color:var(--muted)}
+.skill-note{margin-top:16px;font-size:14px;color:var(--faint);font-weight:300}
+
+/* ---------- experience ---------- */
+.exp{margin-top:26px;display:grid;gap:0;border-top:1px solid var(--line)}
+.exp-item{display:grid;grid-template-columns:230px 1fr;gap:22px;padding:26px 4px;border-bottom:1px solid var(--line)}
+.exp-item .where{font-family:"Bebas Neue",sans-serif;font-size:21px;letter-spacing:.05em;color:#fff;line-height:1.15}
+.exp-item .where span{display:block;font-family:"Outfit",sans-serif;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--magenta);margin-top:5px}
+.exp-item p{color:var(--muted);font-weight:300;max-width:640px}
+.exp-item p strong{color:#fff;font-weight:600}
+@media(max-width:680px){.exp-item{grid-template-columns:1fr;gap:8px}}
+
+/* ---------- about strip ---------- */
+.about{
+  margin-top:64px;border:1px solid var(--line);border-radius:26px;padding:34px 30px;
+  background:linear-gradient(140deg,rgba(123,30,90,.4),rgba(255,122,184,.06) 60%,transparent);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center;
+}
+.about h2{font-size:clamp(32px,5vw,44px)}
+.about p{color:var(--muted);font-weight:300;margin-top:10px;max-width:560px}
+.facts{display:grid;gap:10px}
+.fact{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed var(--line);padding-bottom:9px;font-size:14.5px}
+.fact span{color:var(--faint)}
+.fact b{font-weight:600;text-align:right}
+@media(max-width:760px){.about{grid-template-columns:1fr;padding:28px 22px}}
+
+/* ---------- contact ---------- */
+.contact{text-align:center;padding:84px 0 30px}
+.contact .script-line{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(24px,4.5vw,34px);color:var(--pink)}
+.contact h2{font-size:clamp(52px,10vw,96px);margin:8px 0 14px}
+.contact p{color:var(--muted);font-weight:300;max-width:520px;margin:0 auto}
+.contact-ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+.socials{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+.social{
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:14.5px;font-weight:500;
+  border:1px solid var(--line);border-radius:999px;padding:11px 19px;min-height:44px;color:var(--muted);
+  background:rgba(255,255,255,.02);transition:all .18s ease;cursor:pointer;font-family:inherit;
+}
+.social:hover{color:#fff;border-color:var(--pink);background:rgba(255,122,184,.1)}
+.social svg{width:17px;height:17px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 10px;text-align:center;color:var(--faint);font-size:13.5px}
+footer b{color:var(--muted)}
+
+/* ---------- sticky mobile CTA ---------- */
+.sticky-cta{
+  position:fixed;left:14px;right:14px;z-index:60;display:none;gap:10px;
+  bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+}
+.sticky-cta a{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
+  font-weight:700;font-size:15px;min-height:54px;border-radius:16px;color:#fff;
+  box-shadow:0 16px 36px rgba(0,0,0,.5);
+}
+.sticky-cta .wa{background:linear-gradient(135deg,#25d366,#128c4b)}
+.sticky-cta .call{background:linear-gradient(135deg,var(--magenta),#b81f6f)}
+.sticky-cta svg{width:19px;height:19px}
+@media(max-width:760px){.sticky-cta{display:flex}}
+
+/* reveal */
+.reveal{opacity:1}
+@keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+.reveal.in{animation:rise .55s ease both}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee-track,.avail i{animation:none}
+  .reveal.in{animation:none}
+  .btn,.card,.play{transition:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Moh'd Jamshi — home">
+      <span class="brand-mark">MJ</span>
+      <span class="brand-text"><b>Moh'd Jamshi</b><span>Mohamed Jamsheer</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#clients">Clients</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a class="nav-cta" href="#contact">Hire Me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap" id="top">
+  <span class="avail"><i></i> Immediate joiner · Baniyas East, Abu Dhabi, UAE</span>
+  <h1>Moh'd<br><span class="script">Jamshi</span></h1>
+  <p class="role"><strong>Mohamed Jamsheer</strong> — <strong>video editor &amp; filmmaker</strong> making wedding films, events, travel stories and brand reels — shot and edited end-to-end on phone with CapCut. Also into web design, now learning web development.</p>
+  <div class="hero-ctas">
+    <a class="btn btn-wa" href="https://wa.me/971552827857?text=Hi%20Mohamed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.22 8.22m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28"/></svg>
+      WhatsApp Me
+    </a>
+    <a class="btn btn-primary" href="#work">Watch My Work</a>
+    <a class="btn btn-ghost" href="https://www.instagram.com/moh.d_jamshi" target="_blank" rel="noopener">@moh.d_jamshi</a>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>12.7<em>K</em></b><span>Views on top wedding reel</span></div>
+    <div class="stat"><b>400<em>+</em></b><span>Posts on Instagram</span></div>
+    <div class="stat"><b>5</b><span>Client favourites — weddings, stage show &amp; festival</span></div>
+    <div class="stat"><b>5<em>+</em> yrs</b><span>Finance &amp; operations experience</span></div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>Wedding Films</span><span>Event Coverage</span><span>Travel Films</span><span>Brand Reels</span><span>Stage Shows</span><span>CapCut Editing</span><span>Web Design</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="sec-head reveal">
+      <div>
+        <h2>Selected <span class="script">work</span></h2>
+        <p class="sec-sub">Chosen for feel and editing quality — not just views. Tap any card to watch the full video on Instagram.</p>
+      </div>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter work by category">
+      <button class="filter" data-filter="all" aria-pressed="true">All Work</button>
+      <button class="filter" data-filter="wedding" aria-pressed="false">Weddings</button>
+      <button class="filter" data-filter="event" aria-pressed="false">Events</button>
+      <button class="filter" data-filter="story" aria-pressed="false">Travel &amp; Story</button>
+      <button class="filter" data-filter="brand" aria-pressed="false">Brand</button>
+    </div>
+
+    <div class="grid" id="workGrid">
+      <a class="card reveal" data-cat="wedding" href="https://www.instagram.com/reel/Ddf4MNpP9Pm/" target="_blank" rel="noopener" aria-label="Watch Shehbas and Afrin — Him and I, wedding film, on Instagram">
+        <div class="art a1"><span class="glyph">S &amp; A</span><span class="ring" style="width:190px;height:190px;top:16%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Wedding Film</span><span class="badge views">12.7K views</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Shehbas &amp; Afrin — “Him and I”</h3><p>Wedding film · client favourite</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="wedding" href="https://www.instagram.com/reel/DcBmGcrpBBa/" target="_blank" rel="noopener" aria-label="Watch Favas and Nisma wedding edit on Instagram">
+        <div class="art a2"><span class="glyph">F &amp; N</span><span class="ring" style="width:190px;height:190px;top:16%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Wedding Film</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Favas &amp; Nisma — Wedding Edit</h3><p>Wedding film · client favourite</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="story" href="https://www.instagram.com/reel/Dd6pE3VJhZ5/" target="_blank" rel="noopener" aria-label="Watch Winter Is Coming — Manali travel film on Instagram">
+        <div class="art a3"><span class="glyph">Manali</span><span class="ring" style="width:230px;height:230px;top:8%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Travel Film</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Winter Is Coming — Manali</h3><p>Travel film · shot on iPhone</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="event" href="https://www.instagram.com/reel/DgfBgulqr7f/" target="_blank" rel="noopener" aria-label="Watch Eid Al Etihad 55 Abu Dhabi event coverage on Instagram">
+        <div class="art a4"><span class="glyph">55</span><span class="ring" style="width:190px;height:190px;top:16%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Event</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Eid Al Etihad 55 — Abu Dhabi</h3><p>Event &amp; cultural coverage</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="event" href="https://www.instagram.com/reel/DgzpB9uJ3N5/" target="_blank" rel="noopener" aria-label="Watch Nalla Neram — Sheikh Zayed Festival film on Instagram">
+        <div class="art a5"><span class="glyph">Nalla Neram</span><span class="ring" style="width:230px;height:230px;top:8%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Festival</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Nalla Neram — Sheikh Zayed Festival</h3><p>Festival night film</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="event" href="https://www.instagram.com/reel/DcdmNbePU9H/" target="_blank" rel="noopener" aria-label="Watch Milad-un-Nabi — Nabidhinam Festival on Instagram">
+        <div class="art a9"><span class="glyph">Nabidhinam</span><span class="ring" style="width:230px;height:230px;top:8%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Festival</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Milad-un-Nabi — Nabidhinam Festival</h3><p>Festival / Event Coverage · client favourite</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="event" href="https://www.instagram.com/reel/DWngOIEiYdc/" target="_blank" rel="noopener" aria-label="Watch Music 4 Night — Stage Show, stage show and event coverage, on Instagram">
+        <div class="art a10"><span class="glyph">Music 4 Night</span><span class="ring" style="width:230px;height:230px;top:8%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Stage Show</span><span class="badge views">6.6K views</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Music 4 Night — Stage Show</h3><p>Stage Show / Event Coverage · client favourite</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="story" href="https://www.instagram.com/reel/Dgj1oquqy3K/" target="_blank" rel="noopener" aria-label="Watch Peace Over Everything on Instagram">
+        <div class="art a6"><span class="glyph">Peace</span><span class="ring" style="width:190px;height:190px;top:16%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Storytelling</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Peace Over Everything</h3><p>Emotional storytelling · text overlay</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="story" href="https://www.instagram.com/reel/Dg1th98p0yr/" target="_blank" rel="noopener" aria-label="Watch Far From Home expat-life montage on Instagram">
+        <div class="art a7"><span class="glyph">Far From Home</span><span class="ring" style="width:230px;height:230px;top:8%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Montage</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Far From Home</h3><p>Expat-life montage</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+
+      <a class="card reveal" data-cat="brand" href="https://www.instagram.com/reel/DLz9imTSPOm/" target="_blank" rel="noopener" aria-label="Watch Choice Is Yours — Camzy Bite brand video on Instagram">
+        <div class="art a8"><span class="glyph">Camzy Bite</span><span class="ring" style="width:230px;height:230px;top:8%;left:50%;transform:translateX(-50%)"></span></div>
+        <span class="badge">Brand Video</span>
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+        <div class="card-body"><h3>Choice Is Yours — Camzy Bite</h3><p>Brand / promotional video</p><span class="watch">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- CLIENT LOVE -->
+  <section id="clients">
+    <div class="reveal">
+      <h2>Client <span class="script">love</span></h2>
+      <p class="sec-sub">Great feedback across the board — three wedding couples loved their reels and edits, and so did the clients behind a stage show and the Nabidhinam festival.</p>
+    </div>
+    <div class="love-grid">
+      <article class="love reveal">
+        <div class="hearts" aria-hidden="true">♥ ♥ ♥</div>
+        <h3>Shaniba &amp; Muneeb</h3>
+        <p>Loved their wedding reels — great feedback on the edit and the feel of the film.</p>
+        <span class="tag">Wedding Reels</span>
+      </article>
+      <article class="love reveal">
+        <div class="hearts" aria-hidden="true">♥ ♥ ♥</div>
+        <h3>Shehbas &amp; Afrin</h3>
+        <p>Their “Him and I” wedding reel reached 12.7K views — and the couple loved it.</p>
+        <span class="tag">Wedding Reels</span>
+      </article>
+      <article class="love reveal">
+        <div class="hearts" aria-hidden="true">♥ ♥ ♥</div>
+        <h3>Favas &amp; Nisma</h3>
+        <p>Great feedback on their wedding edit — a client favourite in this portfolio.</p>
+        <span class="tag">Wedding Reels</span>
+      </article>
+      <article class="love wide reveal">
+        <div class="hearts" aria-hidden="true">♥ ♥ ♥</div>
+        <h3>Stage Show</h3>
+        <p>Great client feedback for the stage show coverage — live energy, captured and edited to keep the night alive.</p>
+        <span class="tag">Event Coverage</span><br>
+        <a class="watch" href="https://www.instagram.com/reel/DWngOIEiYdc/" target="_blank" rel="noopener">Watch the reel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </article>
+      <article class="love wide reveal">
+        <div class="hearts" aria-hidden="true">♥ ♥ ♥</div>
+        <h3>Nabidhinam Festival</h3>
+        <p>Great client feedback for the Milad-un-Nabi festival film — a client favourite in this portfolio.</p>
+        <span class="tag">Festival Coverage</span><br>
+        <a class="watch" href="https://www.instagram.com/reel/DcdmNbePU9H/" target="_blank" rel="noopener">Watch the reel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="reveal">
+      <h2>What I <span class="script">do</span></h2>
+      <p class="sec-sub">One person, phone in hand, from shoot to final export — fast turnaround without a big crew.</p>
+    </div>
+    <div class="services">
+      <div class="service reveal"><span class="no">01</span><h3>Wedding Films &amp; Reels</h3><p>Highlights, reception moments and emotional edits couples actually rewatch — delivered ready for Instagram.</p></div>
+      <div class="service reveal"><span class="no">02</span><h3>Events &amp; Stage Shows</h3><p>Festivals, cultural celebrations and live shows covered with energy — colour, captions and cuts that keep the night alive.</p></div>
+      <div class="service reveal"><span class="no">03</span><h3>Travel &amp; Story Films</h3><p>Cinematic travel reels and personal storytelling montages, shot on iPhone and finished in CapCut.</p></div>
+      <div class="service reveal"><span class="no">04</span><h3>Brand &amp; Social Content</h3><p>Promotional reels, Canva posters and social content for small businesses — plus web design as I grow into development.</p></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="reveal">
+      <h2>Skills &amp; <span class="script">tools</span></h2>
+      <p class="sec-sub">Honest list: phone-first editing today, web development in progress — learning in the open.</p>
+    </div>
+    <div class="skill-groups">
+      <div class="skill-box reveal">
+        <h3>Video Editing</h3>
+        <div class="chips">
+          <span class="chip">CapCut (Phone)</span>
+          <span class="chip">Wedding Films</span>
+          <span class="chip">Event Coverage</span>
+          <span class="chip">Travel Films</span>
+          <span class="chip">Reels / Shorts</span>
+          <span class="chip">Text &amp; Captions</span>
+          <span class="chip">Colour &amp; Transitions</span>
+          <span class="chip">Canva Posters</span>
+        </div>
+        <p class="skill-note">Shot and edited end-to-end on phone — weddings, events, modelling shoots and brand content.</p>
+      </div>
+      <div class="skill-box reveal">
+        <h3>Design &amp; Web</h3>
+        <div class="chips">
+          <span class="chip">Web Design</span>
+          <span class="chip">HTML / CSS</span>
+          <span class="chip learning">JavaScript (Learning)</span>
+          <span class="chip learning">C++ (Learning)</span>
+          <span class="chip">VS Code</span>
+        </div>
+        <p class="skill-note">Currently learning web development and setting up my VS Code workflow. This very page is part of that journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="reveal">
+      <h2>Experience <span class="script">highlights</span></h2>
+    </div>
+    <div class="exp">
+      <div class="exp-item reveal">
+        <div class="where">Moh'd Jamshi<span>Video Editor &amp; Filmmaker</span></div>
+        <p>Wedding, event and modelling shoots <strong>shot and edited end-to-end on phone</strong> — from filming the day to colour, captions and the final reel. Published across Instagram and YouTube as <strong>@moh.d_jamshi</strong>. <em>Client works under Jamshi Cutz.</em></p>
+      </div>
+      <div class="exp-item reveal">
+        <div class="where">Camzy Bite<span>Digital Marketing</span></div>
+        <p>Digital marketing for a food startup — promotional reels, <strong>Canva designs and posters</strong>, and setting up the <strong>Google business listing</strong> so customers could find them.</p>
+      </div>
+      <div class="exp-item reveal">
+        <div class="where">Finance &amp; Operations<span>5+ Years</span></div>
+        <p>Five-plus years in accounting and operations means I work <strong>organised and deadline-driven</strong> — files named, dates kept, deliveries on time. Creative work with a professional backbone.</p>
+      </div>
+    </div>
+
+    <div class="about reveal">
+      <div>
+        <h2>Phone in hand,<br><span class="script">story in heart</span></h2>
+        <p>I’m Mohamed Jamsheer, based in Baniyas East, Abu Dhabi. I believe a phone, a good eye and honest editing can tell a wedding day better than heavy gear ever will. If you need reels that feel like the day itself — let’s talk.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span>Based in</span><b>Baniyas East, Abu Dhabi, UAE</b></div>
+        <div class="fact"><span>Availability</span><b>Immediate joiner</b></div>
+        <div class="fact"><span>Languages</span><b>English · Malayalam · Tamil</b></div>
+        <div class="fact"><span>Main tool</span><b>CapCut (phone)</b></div>
+        <div class="fact"><span>Also learning</span><b>Web development</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <p class="script-line reveal">have a wedding, event or brand to film?</p>
+    <h2 class="reveal">Let’s <span class="script">create</span></h2>
+    <p class="reveal">Message me on WhatsApp or call — I reply fast. Based in Abu Dhabi and available to join immediately.</p>
+    <div class="contact-ctas reveal">
+      <a class="btn btn-wa" href="https://wa.me/971552827857?text=Hi%20Mohamed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.22 8.22m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28"/></svg>
+        +971 55 282 7857
+      </a>
+      <a class="btn btn-primary" href="tel:+971552827857">Call Me</a>
+      <a class="btn btn-ghost" href="mailto:mohmdjamshi@gmail.com">mohmdjamshi@gmail.com</a>
+    </div>
+    <div class="socials reveal">
+      <a class="social" href="https://www.instagram.com/moh.d_jamshi" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
+        Instagram · @moh.d_jamshi
+      </a>
+      <a class="social" href="https://youtube.com/@moh.d_jamshi" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.12-2.14C19 4.55 12 4.55 12 4.55s-7 0-8.88.51A3 3 0 0 0 1 7.2 31.3 31.3 0 0 0 .55 12 31.3 31.3 0 0 0 1 16.8a3 3 0 0 0 2.12 2.14c1.88.51 8.88.51 8.88.51s7 0 8.88-.51A3 3 0 0 0 23 16.8 31.3 31.3 0 0 0 23.45 12 31.3 31.3 0 0 0 23 7.2M9.75 15.57V8.43L15.82 12z"/></svg>
+        YouTube · @moh.d_jamshi
+      </a>
+      <button class="social" id="copyEmail" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span id="copyLabel">Copy email</span>
+      </button>
+    </div>
+  </section>
+
+  <footer>
+    <b>Moh'd Jamshi</b> · Mohamed Jamsheer · Baniyas East, Abu Dhabi, UAE<br>
+    Wedding films · Events · Travel · Brand reels — shot &amp; edited on phone.
+  </footer>
+</main>
+
+<div class="sticky-cta">
+  <a class="wa" href="https://wa.me/971552827857?text=Hi%20Mohamed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.22 8.22m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28"/></svg>
+    WhatsApp
+  </a>
+  <a class="call" href="tel:+971552827857">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call Now
+  </a>
+</div>
+
+<script>
+(function(){
+  // duplicate marquee for seamless loop
+  var track = document.getElementById('marqueeTrack');
+  track.innerHTML += track.innerHTML;
+
+  // work filter
+  var filters = document.querySelectorAll('.filter');
+  var cards = document.querySelectorAll('#workGrid .card');
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filters.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hide', !show);
+        if (show) card.classList.add('in');
+      });
+    });
+  });
+
+  // reveal on scroll
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // copy email
+  var copyBtn = document.getElementById('copyEmail');
+  var copyLabel = document.getElementById('copyLabel');
+  copyBtn.addEventListener('click', function(){
+    var email = 'mohmdjamshi@gmail.com';
+    function done(){ copyLabel.textContent = 'Copied ✓'; setTimeout(function(){ copyLabel.textContent = 'Copy email'; }, 2200); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done).catch(function(){ copyLabel.textContent = email; });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = email; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e) { copyLabel.textContent = email; }
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
